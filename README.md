@@ -13,7 +13,7 @@
 - It will optimize your pose graph
 
 ## Input Data
-- **Bag file used:** 
+- **Bag file used:** `~/lidar_bags/lidar_bag/lidar_bag`
 - **LiDAR topic:** `/livox/lidar`
 - **LiDAR frame ID:** 
 - **Did you need to rename/remap any topics?** 
