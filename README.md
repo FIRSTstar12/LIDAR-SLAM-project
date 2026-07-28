@@ -2,18 +2,19 @@
 
 ## Selected System
 <!-- Which of the 3 options are you using? -->
-- **System name:** 
-- **Repository link:** 
-- **Why I picked this one:** 
+- **System name:** KISS-SLAM
+- **Repository link:** https://github.com/abwerby/kiss-slam-ros2 
+- **Why I picked this one:** I wanted to to learn how research code is structured outside a simple ROS launch workflow.
 
 ## System Summary
 <!-- In your own words: what does this system do? Does it use LiDAR only, or LiDAR + IMU? -->
-
+- It is only LiDAR SLAM no IMU data
+- You get a local map built while running it
+- It will optimize your pose graph
 
 ## Input Data
 - **Bag file used:** 
 - **LiDAR topic:** `/livox/lidar`
-- **IMU topic (if used):** `/livox/imu`
 - **LiDAR frame ID:** 
 - **Did you need to rename/remap any topics?** 
 
